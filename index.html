@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rapid Hot Water &amp; Plumbing — Melbourne</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>%F0%9F%94%A5</text></svg>">
+<style>
+  :root {
+    --ink: #14211f;
+    --muted: #5c6d6a;
+    --line: #dfe5e3;
+    --bg: #f6f4ef;
+    --card: #ffffff;
+    --accent: #b4491f;
+    --accent-ink: #ffffff;
+    --ok: #1c6b4b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.55 "Segoe UI", system-ui, sans-serif;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+  header { border-bottom: 1px solid var(--line); background: var(--card); }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0; }
+  .brand { font-weight: 700; letter-spacing: -0.01em; font-size: 1.15rem; }
+  .brand span { color: var(--accent); }
+  .callnow { font-weight: 600; color: var(--ink); text-decoration: none; white-space: nowrap; }
+
+  .hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; padding: 56px 0 64px; align-items: start; }
+  h1 { font-size: clamp(2rem, 4vw, 2.9rem); line-height: 1.1; margin: 0 0 16px; letter-spacing: -0.02em; }
+  .lede { font-size: 1.1rem; color: var(--muted); margin: 0 0 28px; }
+  ul.points { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  ul.points li { padding-left: 28px; position: relative; }
+  ul.points li::before {
+    content: ""; position: absolute; left: 0; top: 8px;
+    width: 14px; height: 8px; border-left: 2.5px solid var(--accent);
+    border-bottom: 2.5px solid var(--accent); transform: rotate(-45deg);
+  }
+
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 28px; box-shadow: 0 1px 2px rgba(20,33,31,.05), 0 12px 28px -18px rgba(20,33,31,.35);
+  }
+  .card h2 { margin: 0 0 4px; font-size: 1.3rem; letter-spacing: -0.01em; }
+  .card p.sub { margin: 0 0 20px; color: var(--muted); font-size: .95rem; }
+
+  label { display: block; font-size: .85rem; font-weight: 600; margin: 0 0 6px; }
+  input, textarea {
+    width: 100%; padding: 11px 13px; font: inherit; color: var(--ink);
+    background: #fcfcfb; border: 1px solid var(--line); border-radius: 7px;
+  }
+  input:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+  textarea { resize: vertical; min-height: 84px; }
+  .field { margin-bottom: 16px; }
+
+  button {
+    width: 100%; padding: 13px; font: inherit; font-weight: 700;
+    background: var(--accent); color: var(--accent-ink);
+    border: 0; border-radius: 7px; cursor: pointer;
+  }
+  button:hover:not(:disabled) { filter: brightness(1.08); }
+  button:disabled { opacity: .55; cursor: default; }
+
+  .status { display: none; padding: 4px 0 2px; }
+  .status.show { display: block; }
+  .tick {
+    width: 44px; height: 44px; border-radius: 50%; margin: 0 0 18px;
+    background: var(--ok); display: grid; place-items: center;
+  }
+  .tick::after {
+    content: ""; width: 15px; height: 8px; margin-top: -4px;
+    border-left: 3px solid #fff; border-bottom: 3px solid #fff;
+    transform: rotate(-45deg);
+  }
+  .status h3 { margin: 0 0 10px; font-size: 1.3rem; letter-spacing: -0.01em; }
+  .status p { margin: 0 0 12px; color: var(--muted); font-size: .97rem; }
+  .status p:last-child { margin-bottom: 0; }
+  .status strong { color: var(--ink); font-weight: 600; }
+
+  footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 22px 0 40px; color: var(--muted); font-size: .85rem; }
+
+  @media (max-width: 820px) {
+    .hero { grid-template-columns: 1fr; gap: 32px; padding: 36px 0 40px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <div class="brand">Rapid <span>Hot Water</span> &amp; Plumbing</div>
+    <a class="callnow" href="tel:+61300000000">1300 000 000</a>
+  </div>
+</header>
+
+<main class="wrap hero">
+  <div>
+    <h1>No hot water? We’ll call you back in five minutes.</h1>
+    <p class="lede">
+      Licensed Melbourne plumbers, same-day hot water repairs and replacements.
+      Tell us what’s happened and one of our team rings you straight back.
+    </p>
+    <ul class="points">
+      <li>Same-day service across metro Melbourne</li>
+      <li>Upfront pricing before any work starts</li>
+      <li>Licensed &amp; insured — VBA 000000</li>
+      <li>Gas, electric, solar and heat pump systems</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div id="form-head">
+      <h2>Get a callback</h2>
+      <p class="sub">Takes about 20 seconds.</p>
+    </div>
+
+    <form id="lead-form" novalidate>
+      <div class="field">
+        <label for="name">Your name</label>
+        <input id="name" name="name" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="message">What’s going on?</label>
+        <textarea id="message" name="message" placeholder="e.g. Hot water system died this morning, no hot water at all, need someone today"></textarea>
+      </div>
+      <button type="submit" id="submit">Request my callback</button>
+    </form>
+
+    <div class="status" id="status">
+      <div class="tick"></div>
+      <h3 id="thanks">Thanks, we’ve got your details.</h3>
+      <p id="callback">One of our plumbers will call you in the next 5 minutes.</p>
+      <p>If you don’t hear from us, give us a ring on <strong>1300 000 000</strong> —
+         we’d rather you got sorted than waited.</p>
+    </div>
+  </div>
+</main>
+
+<footer class="wrap">
+  Rapid Hot Water &amp; Plumbing · Melbourne VIC · Demo site
+</footer>
+
+<script>
+  const form = document.getElementById('lead-form');
+  const button = document.getElementById('submit');
+  const status = document.getElementById('status');
+  const thanks = document.getElementById('thanks');
+  const callback = document.getElementById('callback');
+
+  // Formspree keeps a durable record of every lead and emails it through.
+  // It CANNOT trigger the automation — only a server holding TRIGGER_SECRET_KEY
+  // can do that — so it runs alongside /api/lead, never instead of it.
+  // A form ID is public by design; blank it to switch Formspree off.
+  const FORMSPREE = 'https://formspree.io/f/mzeprlww';
+
+  function showConfirmation(fields) {
+    const firstName = (fields.name || '').trim().split(/\s+/)[0];
+    if (firstName) thanks.textContent = `Thanks ${firstName}, we’ve got your details.`;
+
+    const phone = (fields.phone || '').trim();
+    if (phone) {
+      callback.textContent = `One of our plumbers will call you on ${phone} in the next 5 minutes.`;
+    }
+
+    // Hide the form's own heading too, or the confirmation reads as though the
+    // form is still waiting to be filled in.
+    document.getElementById('form-head').style.display = 'none';
+    form.style.display = 'none';
+    status.classList.add('show');
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!form.name.value.trim() || !form.email.value.trim()) {
+      alert('Please add your name and email.');
+      return;
+    }
+
+    button.disabled = true;
+    button.textContent = 'Sending…';
+
+    const fields = Object.fromEntries(new FormData(form));
+
+    // Fire-and-forget, deliberately. If Formspree is slow, rate-limited, or
+    // down, it must not delay the confirmation or surface an error to someone
+    // watching over your shoulder — so it is never awaited and never throws.
+    if (FORMSPREE) {
+      fetch(FORMSPREE, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(fields),
+      }).catch(() => {});
+    }
+
+    // The confirmation shows no matter what. On a public site the automation
+    // may be unconfigured, rate-limited, or mid-deploy — none of which is the
+    // visitor's problem, and none of which should ever render as an error on a
+    // page a prospect is looking at. Failures go to the console, not the screen.
+    // Nothing here hints that an email is pending either: a page announcing
+    // "your reply arrives in 45 seconds" tells the prospect they're watching a
+    // demo. Letting it land unannounced is the moment worth selling.
+    try {
+      const res = await fetch('/api/lead', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(fields),
+      });
+      const json = await res.json().catch(() => ({}));
+      if (!json.ok) console.warn('[lead] not triggered:', json.error || res.status);
+      else console.info('[lead] triggered run', json.runId);
+    } catch (err) {
+      console.warn('[lead] trigger request failed:', err);
+    }
+
+    showConfirmation(fields);
+  });
+</script>
+
+</body>
+</html>

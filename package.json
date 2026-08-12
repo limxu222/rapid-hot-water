@@ -1,0 +1,10 @@
+{
+  "name": "speed-to-lead-demo-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Demo landing page for the Speed to Lead automation. Static page plus one serverless function that triggers a Trigger.dev task.",
+  "dependencies": {
+    "@trigger.dev/sdk": "4.5.10"
+  }
+}
